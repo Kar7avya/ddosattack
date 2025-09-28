@@ -1,0 +1,2 @@
+All infected machines are used to send traffic to the victim
+When the attacker decides, all those agent machines start sending huge amounts of data or requests to a target website or server at the same time.
