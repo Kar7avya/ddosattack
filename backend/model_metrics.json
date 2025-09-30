@@ -1,0 +1,29 @@
+{
+    "random_forest": {
+        "accuracy": 0.9992915338292596,
+        "precision": 0.9994910343747553,
+        "recall": 0.9992563018631595,
+        "f1_score": 0.9993736543354864
+    },
+    "svm": {
+        "accuracy": 0.7524574920297555,
+        "precision": 0.6991930787788038,
+        "recall": 0.9869657116016909,
+        "f1_score": 0.8185226664069728
+    },
+    "training_info": {
+        "dataset_size": 225837,
+        "features_used": [
+            "Flow Duration",
+            "Total Fwd Packets",
+            "Total Backward Packets",
+            "Packet Length Variance",
+            "Flow IAT Mean",
+            "Fwd Header Length",
+            "Bwd Header Length",
+            "Flow Packets/s",
+            "Idle Mean"
+        ],
+        "test_size": 0.2
+    }
+}
